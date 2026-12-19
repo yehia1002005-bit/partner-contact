@@ -1,0 +1,118 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: partner_department
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+msgid "<i class=\"fa fa-fw me-1 fa-envelope text-primary\" title=\"Email\"/>"
+msgstr ""
+"<i class=\"fa fa-fw me-1 fa-envelope text-primary\" title=\"البريد "
+"الإلكتروني\"/>"
+
+#. module: partner_department
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+msgid "<i class=\"fa fa-fw me-1 fa-phone text-primary\" title=\"Phone\"/>"
+msgstr "<i class=\"fa fa-fw me-1 fa-phone text-primary\" title=\"الهاتف\"/>"
+
+#. module: partner_department
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+msgid "<i class=\"fa fa-fw me-1 fa-suitcase text-primary\" title=\"Position\"/>"
+msgstr "<i class=\"fa fa-fw me-1 fa-suitcase text-primary\" title=\"المنصب\"/>"
+
+#. module: partner_department
+#. odoo-python
+#: code:addons/partner_department/models/res_partner.py:0
+msgid "A partner contact/department cannot have a department as its parent."
+msgstr "لا يمكن لجهة اتصال أو قسم الشريك أن يكون لقسم كجهة أصل."
+
+#. module: partner_department
+#: model:ir.model.fields,field_description:partner_department.field_res_partner__type
+#: model:ir.model.fields,field_description:partner_department.field_res_users__type
+msgid "Address Type"
+msgstr "نوع العنوان"
+
+#. module: partner_department
+#: model:ir.model,name:partner_department.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: partner_department
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+msgid "Contact image"
+msgstr "صورة جهة الاتصال"
+
+#. module: partner_department
+#: model:ir.model.fields,field_description:partner_department.field_res_partner__department_id
+#: model:ir.model.fields,field_description:partner_department.field_res_users__department_id
+#: model:ir.model.fields.selection,name:partner_department.selection__res_partner__type__department
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+#: model_terms:ir.ui.view,arch_db:partner_department.view_res_partner_filter_department
+msgid "Department"
+msgstr "القسم"
+
+#. module: partner_department
+#: model:ir.model.fields,field_description:partner_department.field_res_partner__department_member_count
+#: model:ir.model.fields,field_description:partner_department.field_res_users__department_member_count
+msgid "Department Member Count"
+msgstr "عدد أعضاء القسم"
+
+#. module: partner_department
+#: model:ir.model.fields,field_description:partner_department.field_res_partner__department_ids
+#: model:ir.model.fields,field_description:partner_department.field_res_users__department_ids
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+msgid "Departments"
+msgstr "الأقسام"
+
+#. module: partner_department
+#: model:ir.model.fields,field_description:partner_department.field_res_partner__department_member_ids
+#: model:ir.model.fields,field_description:partner_department.field_res_users__department_member_ids
+msgid "Direct Members"
+msgstr "الأعضاء المباشرين"
+
+#. module: partner_department
+#: model:ir.model.fields,field_description:partner_department.field_res_partner__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: partner_department
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: partner_department
+#: model:ir.model.fields,field_description:partner_department.field_res_partner__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: partner_department
+#: model:ir.model.fields,field_description:partner_department.field_res_partner__department_all_member_ids
+#: model:ir.model.fields,field_description:partner_department.field_res_users__department_all_member_ids
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+msgid "Members"
+msgstr "الأعضاء"
+
+#. module: partner_department
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+msgid "Name"
+msgstr "الاسم"
+
+#. module: partner_department
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+msgid "Phone"
+msgstr "الهاتف"
+
+#. module: partner_department
+#: model_terms:ir.ui.view,arch_db:partner_department.view_partner_form_department
+msgid "e.g. Engineering"
+msgstr "مثال: الهندسة"

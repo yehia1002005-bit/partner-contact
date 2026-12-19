@@ -1,29 +1,23 @@
-# Translation of Odoo Server.
-# This file contains the translation of the following modules:
-# * base_location_nuts
 #
-# Translators:
-# OCA Transbot <transbot@odoo-community.org>, 2018
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 11.0\n"
+"Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-01-24 03:46+0000\n"
-"PO-Revision-Date: 2018-01-24 03:46+0000\n"
-"Last-Translator: OCA Transbot <transbot@odoo-community.org>, 2018\n"
-"Language-Team: Arabic (https://www.transifex.com/oca/teams/23907/ar/)\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
 "Language: ar\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
-"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner__allowed_nut_ids
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_users__allowed_nut_ids
 msgid "Allowed nuts"
-msgstr ""
+msgstr "ترجمة عربية - Allowed nuts"
 
 #. module: base_location_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.nuts_import_form
@@ -33,24 +27,19 @@ msgstr "إلغاء"
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__child_ids
 msgid "Children"
-msgstr ""
+msgstr "ترجمة عربية - Children"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__code
 msgid "Code"
-msgstr ""
-
-#. module: base_location_nuts
-#: model:ir.model,name:base_location_nuts.model_res_partner
-msgid "Contact"
-msgstr ""
+msgstr "الرمز"
 
 #. module: base_location_nuts
 #: model:ir.model,name:base_location_nuts.model_res_country
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__country_id
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_res_partner_nuts_filter
 msgid "Country"
-msgstr ""
+msgstr "الدولة"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_nuts_import__create_uid
@@ -66,17 +55,21 @@ msgstr "أنشئ في"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_nuts_import__display_name
+#: model:ir.model.fields,field_description:base_location_nuts.field_res_country__display_name
+#: model:ir.model.fields,field_description:base_location_nuts.field_res_partner__display_name
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__display_name
 msgid "Display Name"
 msgstr "اسم العرض"
 
 #. module: base_location_nuts
-#: model_terms:ir.ui.view,arch_db:base_location_nuts.view_res_partner_nuts_filter
-msgid "Group By"
-msgstr "تجميع حسب"
+#: model:ir.model,name:base_location_nuts.model_res_partner
+msgid "Fake Model"
+msgstr "نموذج وهمي"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_nuts_import__id
+#: model:ir.model.fields,field_description:base_location_nuts.field_res_country__id
+#: model:ir.model.fields,field_description:base_location_nuts.field_res_partner__id
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__id
 msgid "ID"
 msgstr "المعرف"
@@ -84,27 +77,27 @@ msgstr "المعرف"
 #. module: base_location_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.nuts_import_form
 msgid "Import"
-msgstr ""
+msgstr "ترجمة عربية - Import"
 
 #. module: base_location_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.nuts_import_form
 msgid "Import NUTS 2013 from ShowVoc"
-msgstr ""
+msgstr "ترجمة عربية - Import NUTS 2013 from ShowVoc"
 
 #. module: base_location_nuts
 #: model:ir.ui.menu,name:base_location_nuts.nuts_import_menu
 msgid "Import NUTS 2024"
-msgstr ""
+msgstr "ترجمة عربية - Import NUTS 2024"
 
 #. module: base_location_nuts
 #: model:ir.actions.act_window,name:base_location_nuts.nuts_import_action
 msgid "Import NUTS 2024 from SHOWVOC"
-msgstr ""
+msgstr "ترجمة عربية - Import NUTS 2024 from SHOWVOC"
 
 #. module: base_location_nuts
 #: model:ir.model,name:base_location_nuts.model_nuts_import
 msgid "Import NUTS items from European ShowVoc service"
-msgstr ""
+msgstr "ترجمة عربية - Import NUTS items from European ShowVoc service"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_nuts_import__write_uid
@@ -122,29 +115,29 @@ msgstr "آخر تحديث في"
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__level
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_res_partner_nuts_filter
 msgid "Level"
-msgstr ""
+msgstr "ترجمة عربية - Level"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,help:base_location_nuts.field_res_country__state_level
 msgid "Level for the state NUTS category."
-msgstr ""
+msgstr "ترجمة عربية - Level for the state NUTS category."
 
 #. module: base_location_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_country_form
 msgid "NUTS"
-msgstr ""
+msgstr "ترجمة عربية - NUTS"
 
 #. module: base_location_nuts
 #: model:ir.model,name:base_location_nuts.model_res_partner_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.res_partner_nuts_form
 msgid "NUTS Item"
-msgstr ""
+msgstr "ترجمة عربية - NUTS Item"
 
 #. module: base_location_nuts
 #: model:ir.actions.act_window,name:base_location_nuts.res_partner_nuts_action
 #: model:ir.ui.menu,name:base_location_nuts.res_partner_nuts_menu
 msgid "NUTS Items"
-msgstr ""
+msgstr "ترجمة عربية - NUTS Items"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner__nuts1_id
@@ -152,7 +145,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_partner_form_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_res_partner_filter_nuts
 msgid "NUTS L1"
-msgstr ""
+msgstr "ترجمة عربية - NUTS L1"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner__nuts2_id
@@ -160,7 +153,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_partner_form_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_res_partner_filter_nuts
 msgid "NUTS L2"
-msgstr ""
+msgstr "ترجمة عربية - NUTS L2"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner__nuts3_id
@@ -168,7 +161,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_partner_form_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_res_partner_filter_nuts
 msgid "NUTS L3"
-msgstr ""
+msgstr "ترجمة عربية - NUTS L3"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner__nuts4_id
@@ -176,7 +169,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_partner_form_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_res_partner_filter_nuts
 msgid "NUTS L4"
-msgstr ""
+msgstr "ترجمة عربية - NUTS L4"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__name
@@ -186,38 +179,38 @@ msgstr "الاسم"
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__not_updatable
 msgid "Not Updatable"
-msgstr ""
+msgstr "ترجمة عربية - Not Updatable"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__parent_id
 msgid "Parent"
-msgstr ""
+msgstr "الأصل"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__parent_path
 msgid "Parent Path"
-msgstr ""
+msgstr "ترجمة عربية - Parent Path"
 
 #. module: base_location_nuts
 #. odoo-python
 #: code:addons/base_location_nuts/wizard/nuts_import.py:0
 msgid "Partner NUTS by EU"
-msgstr ""
+msgstr "ترجمة عربية - Partner NUTS by EU"
 
 #. module: base_location_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.view_res_partner_nuts_filter
 msgid "Search NUTS"
-msgstr ""
+msgstr "ترجمة عربية - Search NUTS"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_partner_nuts__state_id
 msgid "State"
-msgstr ""
+msgstr "الولاية"
 
 #. module: base_location_nuts
 #: model:ir.model.fields,field_description:base_location_nuts.field_res_country__state_level
 msgid "State Level"
-msgstr ""
+msgstr "ترجمة عربية - State Level"
 
 #. module: base_location_nuts
 #: model_terms:ir.ui.view,arch_db:base_location_nuts.nuts_import_form
@@ -228,9 +221,15 @@ msgid ""
 "                found already in the system, and DELETING MISSING\n"
 "                ENTRIES from new downloaded file.\n"
 "\n"
-"                Update or deletion is prevented for NUTS entries with the "
-"flag 'Not updatable'."
+"                Update or deletion is prevented for NUTS entries with the flag 'Not updatable'."
 msgstr ""
+"ترجمة عربية - This wizard will download the lastest version of\n"
+"                NUTS 2024 from Europe ShowVoc service.\n"
+"                Updating or creating new NUTS entries if not\n"
+"                found already in the system, and DELETING MISSING\n"
+"                ENTRIES from new downloaded file.\n"
+"\n"
+"                Update or deletion is prevented for NUTS entries with the flag 'Not updatable'."
 
 #. module: base_location_nuts
 #: model_terms:ir.actions.act_window,help:base_location_nuts.res_partner_nuts_action
@@ -239,6 +238,6 @@ msgid ""
 "        in Odoo database in:\n"
 "        Contacts &gt; Configuration &gt; Localization &gt; Import NUTS 2024"
 msgstr ""
-
-#~ msgid "Last Modified on"
-#~ msgstr "آخر تعديل في"
+"ترجمة عربية - You must click at import wizard to populate NUTS items\n"
+"        in Odoo database in:\n"
+"        Contacts &gt; Configuration &gt; Localization &gt; Import NUTS 2024"

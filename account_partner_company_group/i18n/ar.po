@@ -1,0 +1,57 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: account_partner_company_group
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_bank_statement_line__company_group_id
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_invoice_report__company_group_id
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_move__company_group_id
+#: model_terms:ir.ui.view,arch_db:account_partner_company_group.view_account_invoice_filter
+#: model_terms:ir.ui.view,arch_db:account_partner_company_group.view_account_invoice_report_search
+msgid "Company Group"
+msgstr "مجموعة الشركات"
+
+#. module: account_partner_company_group
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_invoice_report__display_name
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_move__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: account_partner_company_group
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_invoice_report__id
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_move__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: account_partner_company_group
+#: model:ir.model,name:account_partner_company_group.model_account_invoice_report
+msgid "Invoices Statistics"
+msgstr "إحصاءات الفواتير"
+
+#. module: account_partner_company_group
+#: model:ir.model,name:account_partner_company_group.model_account_move
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: account_partner_company_group
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_bank_statement_line__company_group_id
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_move__company_group_id
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_payment__company_group_id
+msgid "Company group"
+msgstr "مجموعة الشركات"
+
+#. module: account_partner_company_group
+#: model:ir.model.fields,field_description:account_partner_company_group.field_account_move____last_update
+msgid "Last Modified on"
+msgstr "ترجمة عربية - Last Modified on"

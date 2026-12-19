@@ -1,0 +1,35 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: crm_partner_company_group
+#: model:ir.model.fields,field_description:crm_partner_company_group.field_crm_lead__company_group_id
+#: model_terms:ir.ui.view,arch_db:crm_partner_company_group.view_crm_case_opportunities_filter
+msgid "Company Group"
+msgstr "مجموعة الشركات"
+
+#. module: crm_partner_company_group
+#: model:ir.model.fields,field_description:crm_partner_company_group.field_crm_lead__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: crm_partner_company_group
+#: model:ir.model.fields,field_description:crm_partner_company_group.field_crm_lead__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: crm_partner_company_group
+#: model:ir.model,name:crm_partner_company_group.model_crm_lead
+msgid "Lead"
+msgstr "عميل محتمل"
