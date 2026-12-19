@@ -1,0 +1,62 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Yahya alnajjar <y.alnajjar@outlook.sa>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: partner_country_lang
+#: model:ir.model.fields,help:partner_country_lang.field_res_partner__lang
+#: model:ir.model.fields,help:partner_country_lang.field_res_users__lang
+msgid ""
+"All the emails and documents sent to this contact will be translated in this"
+" language."
+msgstr ""
+"سيتم ترجمة جميع رسائل البريد والمستندات المرسلة إلى جهة الاتصال هذه بهذه "
+"اللغة."
+
+#. module: partner_country_lang
+#: model:ir.model,name:partner_country_lang.model_res_country
+msgid "Country"
+msgstr "الدولة"
+
+#. module: partner_country_lang
+#: model:ir.model.fields,field_description:partner_country_lang.field_res_country__display_name
+#: model:ir.model.fields,field_description:partner_country_lang.field_res_partner__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: partner_country_lang
+#: model:ir.model.fields,field_description:partner_country_lang.field_res_country__lang
+msgid "Enforce language"
+msgstr "فرض اللغة"
+
+#. module: partner_country_lang
+#: model:ir.model,name:partner_country_lang.model_res_partner
+msgid "Fake Model"
+msgstr "نموذج وهمي"
+
+#. module: partner_country_lang
+#: model:ir.model.fields,field_description:partner_country_lang.field_res_country__id
+#: model:ir.model.fields,field_description:partner_country_lang.field_res_partner__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: partner_country_lang
+#: model:ir.model.fields,field_description:partner_country_lang.field_res_partner__lang
+#: model:ir.model.fields,field_description:partner_country_lang.field_res_users__lang
+msgid "Language"
+msgstr "اللغة"
+
+#. module: partner_country_lang
+#: model:ir.model.fields,help:partner_country_lang.field_res_country__lang
+msgid "This country partners' language will be set to this value by default"
+msgstr "ستُضبط لغة شركاء هذه الدولة افتراضيًا بهذه القيمة"
